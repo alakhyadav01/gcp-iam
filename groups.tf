@@ -5,7 +5,7 @@ locals {
     ]
 
     "gcp-viewers" = [
-      # "friend@gmail.com",
+      "rraghuwanshi3096aws@gmail.com",
     ]
   }
 }
