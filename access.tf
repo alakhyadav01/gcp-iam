@@ -6,10 +6,11 @@ locals {
     }
 
 
-    "december-project-santa2" = {
+    /*"december-project-santa2" = {
       "gcp-admins"  = ["roles/compute.admin", "roles/storage.admin", "roles/iam.viewer"]
       "gcp-viewers" = ["roles/viewer"]
     }
+    */
 
 
     "rahul-gnp" = {
