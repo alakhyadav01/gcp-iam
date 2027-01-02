@@ -17,5 +17,15 @@ locals {
       "gcp-admins"  = ["roles/compute.admin", "roles/storage.admin", "roles/iam.viewer"]
       "gcp-viewers" = ["roles/viewer"]
     }
+
+    "rahul-lifecycle-demo" = {
+      "gcp-admins"  = ["roles/compute.admin", "roles/storage.admin", "roles/iam.viewer"]
+      "gcp-viewers" = ["roles/viewer"]
+    }
+
+    "test-project-clickops" = {
+      "gcp-admins"  = ["roles/compute.admin", "roles/storage.admin", "roles/iam.viewer"]
+      "gcp-viewers" = ["roles/viewer"]
+    }
   }
 }
