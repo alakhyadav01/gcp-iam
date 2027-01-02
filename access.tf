@@ -18,7 +18,7 @@ locals {
       "gcp-viewers" = ["roles/viewer"]
     }
 
-    "rahul-lifecycle-demo" = {
+    "rahul-lifecycle-demo-2027" = {
       "gcp-admins"  = ["roles/compute.admin", "roles/storage.admin", "roles/iam.viewer"]
       "gcp-viewers" = ["roles/viewer"]
     }
